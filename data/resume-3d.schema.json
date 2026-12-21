@@ -1,0 +1,76 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "熊飞 · 简历镜头与贴纸配置",
+  "description": "模型底部对齐 Y=0，水平居中于 X=0、Z=0，高度归一化为 1，正面朝 +Z，向上为 +Y。坐标已基于 xiongfei-clay.glb 表面校准。",
+  "type": "object",
+  "required": ["basic", "experiences", "education", "projects", "timeline", "stickers"],
+  "properties": {
+    "timeline": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": { "$ref": "#/definitions/node" },
+      "allOf": [
+        { "contains": { "properties": { "id": { "const": "beijing" } } } },
+        { "contains": { "properties": { "id": { "const": "dalian" } } } },
+        { "contains": { "properties": { "id": { "const": "education" } } } },
+        { "contains": { "properties": { "id": { "const": "ai" } } } }
+      ]
+    },
+    "stickers": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 14,
+      "uniqueItems": true,
+      "items": { "$ref": "#/definitions/sticker" }
+    }
+  },
+  "definitions": {
+    "text": { "type": "string", "minLength": 1 },
+    "nodeId": { "enum": ["beijing", "dalian", "education", "ai"] },
+    "vector": {
+      "type": "array", "minItems": 3, "maxItems": 3,
+      "items": { "type": "number" }
+    },
+    "node": {
+      "type": "object",
+      "required": ["id", "period", "location", "title", "subtitle", "highlights", "camera", "cardSide"],
+      "properties": {
+        "id": { "$ref": "#/definitions/nodeId" },
+        "period": { "$ref": "#/definitions/text" },
+        "location": { "type": "string" },
+        "title": { "$ref": "#/definitions/text" },
+        "subtitle": { "$ref": "#/definitions/text" },
+        "highlights": {
+          "type": "array", "minItems": 2, "maxItems": 3,
+          "items": { "$ref": "#/definitions/text" }
+        },
+        "cardSide": { "enum": ["left", "right"] },
+        "camera": {
+          "type": "object",
+          "required": ["position", "focusStickerId", "fov"],
+          "properties": {
+            "position": { "$ref": "#/definitions/vector" },
+            "focusStickerId": { "type": "string", "minLength": 1, "description": "本节点目标贴纸的 id，以其 position 为注视点" },
+            "fov": { "type": "number", "exclusiveMinimum": 0, "exclusiveMaximum": 180, "description": "垂直视场角，单位为度" }
+          }
+        }
+      }
+    },
+    "sticker": {
+      "type": "object",
+      "required": ["id", "label", "nodeId", "region", "image", "position", "normal", "scale", "rotation"],
+      "properties": {
+        "id": { "$ref": "#/definitions/text" },
+        "label": { "$ref": "#/definitions/text" },
+        "nodeId": { "$ref": "#/definitions/nodeId" },
+        "region": { "enum": ["forehead", "cheek", "jaw", "chest", "collar"] },
+        "image": { "type": "string", "pattern": "^stickers/.+\\.(webp|png|svg)$", "description": "相对于站点根目录的贴图路径" },
+        "position": { "$ref": "#/definitions/vector" },
+        "normal": { "allOf": [{ "$ref": "#/definitions/vector" }], "not": { "const": [0, 0, 0] }, "description": "朝外法线，投影前归一化" },
+        "scale": { "type": "number", "exclusiveMinimum": 0, "description": "贴纸宽度占归一化模型高度的比例" },
+        "rotation": { "type": "number", "description": "绕表面法线的旋转弧度" }
+      }
+    }
+  }
+}

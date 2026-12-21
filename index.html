@@ -1,55 +1,120 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="" />
+    <meta name="theme-color" content="#f6efe3" />
+    <link rel="icon" type="image/jpeg" href="./assets/avatar-real.jpg" />
+    <title>熊飞 · 个人 3D 简历</title>
+    <script type="module" crossorigin src="./assets/index-BXnPHBFw.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DbzAX1kT.css">
+  </head>
+  <body id="top">
+    <noscript>
+      <div class="noscript-banner">请启用 JavaScript 以浏览 3D 交互简历内容。</div>
+    </noscript>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="format-detection" content="telephone=no">
-
-    <title>个人简历</title>
-    <meta name="description" content="在线个人简历">
-    <meta name="robots" content="index, follow">
-
-    <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
-
-    <link rel="icon" type="image/png" href="avatar.png">
-
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
-    <link rel="stylesheet" href="resume.css">
-
-    <script>
-        (function () {
-            var saved = localStorage.getItem('resume-theme');
-            if (saved) document.documentElement.setAttribute('data-theme', saved);
-        })();
-    </script>
-</head>
-
-<body>
-    <!-- 工具栏：主题切换 / 打印 -->
-    <div class="toolbar">
-        <button id="themeBtn" class="tool-btn" title="切换主题" aria-label="切换主题">
-            <i class="ti ti-moon"></i>
-        </button>
-        <button id="printBtn" class="tool-btn" title="打印 / 导出 PDF" aria-label="打印">
-            <i class="ti ti-printer"></i>
-        </button>
+    <!-- 暖调加载进度层（GLB 加载完成后平滑淡出） -->
+    <div id="loader" class="loader-overlay" role="status" aria-live="polite">
+      <div class="loader-card">
+        <div class="loader-avatar-ring">
+          <img src="./assets/avatar-real.jpg" alt="熊飞头像" width="56" height="56" />
+        </div>
+        <p class="loader-title" id="loader-text">正在加载 3D 黏土人像舞台…</p>
+        <div class="loader-track" aria-hidden="true">
+          <div class="loader-fill" id="loader-fill"></div>
+        </div>
+        <span class="loader-percent" id="loader-percent">0%</span>
+      </div>
     </div>
 
-    <main class="resume-container">
-        <article class="resume-paper" id="resumeApp">
-            <div class="loading">正在加载简历数据…</div>
-        </article>
+    <!-- 顶部极简导航（含 2D 真人小头像） -->
+    <header class="topbar" id="topbar">
+      <a class="brand" href="#top" aria-label="回到顶部">
+        <img class="brand-avatar" src="./assets/avatar-real.jpg" alt="熊飞真人头像" width="34" height="34" />
+        <span class="brand-meta">
+          <strong id="nav-name">熊飞</strong>
+          <small id="nav-role">Java · AI</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="#experience">经历轨迹</a>
+        <a href="#projects">代表作品</a>
+        <a href="#skills">技术栈</a>
+        <a href="#contact">联系我</a>
+      </nav>
+      <button type="button" class="nav-cta" id="nav-copy-email" title="复制联系邮箱">复制邮箱</button>
+    </header>
+
+    <main id="app-main" hidden>
+      <div class="story-stage-wrapper">
+        <!-- 3D 暖调柔光舞台（桌面全屏固定，移动端在首屏与时间线区间顶部粘性置顶） -->
+        <div class="stage-shell" id="stage-shell" aria-label="3D 黏土人像交互舞台">
+          <div class="stage-glow" aria-hidden="true"></div>
+          <div id="portrait-stage" class="portrait-stage"></div>
+        </div>
+
+        <!-- 首屏封面：人物居中无遮挡，左下主标题 + 右下章节导览 -->
+        <section class="hero" id="hero">
+          <div class="hero-left">
+            <span class="hero-badge" id="hero-badge"></span>
+            <h1 class="hero-title">
+              <span id="name"></span>
+              <em lang="en" id="english-name"></em>
+            </h1>
+            <p class="hero-headline" id="headline"></p>
+            <p class="hero-positioning">Java 分布式底座 × AI 应用与 VibeCoding 实践</p>
+          </div>
+          <div class="hero-right">
+            <div class="hero-chapters" id="hero-chapters" aria-label="时间线快捷锚点"></div>
+            <a class="scroll-cue" href="#experience">
+              <span>向下滚动 · 镜头漫游</span>
+              <span class="scroll-arrow" aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- 4 段滚动运镜时间线（桌面左右交替避让，移动端下方卡片流） -->
+        <section class="timeline-section" id="experience" aria-label="个人经历时间线">
+          <div class="timeline-track" id="timeline-track"></div>
+        </section>
+      </div>
+
+      <!-- 线下编辑内容层：作品集 / 核心能力与技术栈 / 联系名片 -->
+      <div class="editorial-sheet">
+        <section class="content-section" id="projects">
+          <div class="section-head">
+            <span class="section-kicker">PORTFOLIO · 精选实践</span>
+            <h2>代表作品与 AI 实践</h2>
+            <p class="section-lead">以高可用 Java 分布式后端为底座，结合 AI 智能体工作流与 VibeCoding 加速真实业务落地。</p>
+          </div>
+          <div class="projects-featured" id="projects-featured"></div>
+          <div class="projects-grid" id="projects-grid"></div>
+        </section>
+
+        <section class="content-section" id="skills">
+          <div class="section-head">
+            <span class="section-kicker">CAPABILITIES · 底座与履历</span>
+            <h2>核心优势与技术栈</h2>
+            <p class="section-lead" id="summary-text"></p>
+          </div>
+          <div class="highlights-grid" id="highlights-grid"></div>
+          <div class="skills-grid" id="skills-grid"></div>
+          <div class="edu-work-strip" id="edu-work-strip"></div>
+        </section>
+
+        <footer class="content-section contact-section" id="contact">
+          <div class="contact-card" id="contact-card"></div>
+          <div class="footer-bar">
+            <span id="footer-copy"></span>
+            <a class="back-top" href="#top">回到顶部 ↑</a>
+          </div>
+        </footer>
+      </div>
     </main>
 
-    <div class="toast" id="toastBox">
-        <i class="ti ti-circle-check"></i>
-        <span id="toastMessage"></span>
-    </div>
-
-    <script src="resume.js" defer></script>
-</body>
-
+    <!-- 轻提示 Toast -->
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </body>
 </html>
