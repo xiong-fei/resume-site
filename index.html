@@ -7,8 +7,8 @@
     <meta name="theme-color" content="#f6efe3" />
     <link rel="icon" type="image/jpeg" href="./assets/avatar-real.jpg" />
     <title>熊飞 · 个人 3D 简历</title>
-    <script type="module" crossorigin src="./assets/index-BXnPHBFw.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DbzAX1kT.css">
+    <script type="module" crossorigin src="./assets/index-B9WPIy6O.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-bpZb_iDL.css">
   </head>
   <body id="top">
     <noscript>
@@ -21,7 +21,7 @@
         <div class="loader-avatar-ring">
           <img src="./assets/avatar-real.jpg" alt="熊飞头像" width="56" height="56" />
         </div>
-        <p class="loader-title" id="loader-text">正在加载 3D 黏土人像舞台…</p>
+        <p class="loader-title" id="loader-text">正在加载 3D 潮玩全身舞台…</p>
         <div class="loader-track" aria-hidden="true">
           <div class="loader-fill" id="loader-fill"></div>
         </div>
@@ -49,13 +49,17 @@
 
     <main id="app-main" hidden>
       <div class="story-stage-wrapper">
-        <!-- 3D 暖调柔光舞台（桌面全屏固定，移动端在首屏与时间线区间顶部粘性置顶） -->
-        <div class="stage-shell" id="stage-shell" aria-label="3D 黏土人像交互舞台">
+        <!-- 3D 暖调柔光舞台（四层景深：暖光与破屏大字在后 → 3D 全身公仔 → 异形贴纸 → 前景名片） -->
+        <div class="stage-shell" id="stage-shell" aria-label="3D 潮玩全身交互舞台">
           <div class="stage-glow" aria-hidden="true"></div>
+          <div class="hero-backdrop-type" id="hero-backdrop-type" aria-hidden="true">
+            <span class="backdrop-row-main">XIONG FEI</span>
+            <span class="backdrop-row-sub">JAVA · AI · VIBECODING</span>
+          </div>
           <div id="portrait-stage" class="portrait-stage"></div>
         </div>
 
-        <!-- 首屏封面：人物居中无遮挡，左下主标题 + 右下章节导览 -->
+        <!-- 首屏封面：人物居中破屏而出，左下主标题 + 底部互动轻提示 + 右下章节导览 -->
         <section class="hero" id="hero">
           <div class="hero-left">
             <span class="hero-badge" id="hero-badge"></span>
@@ -65,6 +69,10 @@
             </h1>
             <p class="hero-headline" id="headline"></p>
             <p class="hero-positioning">Java 分布式底座 × AI 应用与 VibeCoding 实践</p>
+          </div>
+          <div class="stage-hint" id="stage-hint" aria-hidden="true">
+            <span class="stage-hint-dot"></span>
+            <span>拖动可 360° 旋转 · 点击贴纸直达经历</span>
           </div>
           <div class="hero-right">
             <div class="hero-chapters" id="hero-chapters" aria-label="时间线快捷锚点"></div>
@@ -113,6 +121,12 @@
         </footer>
       </div>
     </main>
+
+    <!-- 桌面端贴纸悬停紧凑浮签 -->
+    <div id="sticker-tooltip" class="sticker-tooltip" role="tooltip" hidden>
+      <strong class="tooltip-title"></strong>
+      <span class="tooltip-sub"></span>
+    </div>
 
     <!-- 轻提示 Toast -->
     <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>

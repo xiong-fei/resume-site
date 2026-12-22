@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "熊飞 · 简历镜头与贴纸配置",
-  "description": "模型底部对齐 Y=0，水平居中于 X=0、Z=0，高度归一化为 1，正面朝 +Z，向上为 +Y。坐标已基于 xiongfei-clay.glb 表面校准。",
+  "description": "模型底部对齐 Y=0，水平居中于 X=0、Z=0，高度归一化为 1，正面朝 +Z，向上为 +Y。坐标已基于 xiongfei-fullbody.glb 表面校准。",
   "type": "object",
   "required": ["basic", "experiences", "education", "projects", "timeline", "stickers"],
   "properties": {
@@ -64,7 +64,7 @@
         "id": { "$ref": "#/definitions/text" },
         "label": { "$ref": "#/definitions/text" },
         "nodeId": { "$ref": "#/definitions/nodeId" },
-        "region": { "enum": ["forehead", "cheek", "jaw", "chest", "collar"] },
+        "region": { "enum": ["forehead", "cheek", "jaw", "chest", "collar", "thigh", "pocket"] },
         "image": { "type": "string", "pattern": "^stickers/.+\\.(webp|png|svg)$", "description": "相对于站点根目录的贴图路径" },
         "position": { "$ref": "#/definitions/vector" },
         "normal": { "allOf": [{ "$ref": "#/definitions/vector" }], "not": { "const": [0, 0, 0] }, "description": "朝外法线，投影前归一化" },
