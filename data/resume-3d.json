@@ -36,9 +36,9 @@
       "desc": "精通 SpringCloud / Dubbo / Nacos / Seata 等主流组件，具备从技术选型、架构设计到核心模块落地的完整实战经验，支撑多系统高可用、高扩展。"
     },
     {
-      "icon": "ti-database",
-      "title": "大数据与实时链路",
-      "desc": "基于 Kafka 实时消费 + ClickHouse 时序存储 + XXL-Job 阈值计算构建秒级告警链路，落地 7 天 / 30 天历史数据动态阈值算法。"
+      "icon": "ti-sparkles",
+      "title": "AI 智能体与知识库工程",
+      "desc": "将行业业务与 Java 后端封装为智能体工具，落地报告分章编审、SSE 实时审查与 FastGPT 增量知识库同步，跑通 AI 应用生产级交付。"
     },
     {
       "icon": "ti-shield-check",
@@ -48,7 +48,7 @@
   ],
   "summary": {
     "title": "个人简介",
-    "content": "2.5 年+ Java 后端全流程开发经验，深耕智慧农业与大数据平台领域，参与多个国家级农业项目核心开发。扎实掌握 Java 核心技术及主流开源框架，深入理解 MySQL、Redis 底层原理，具备优秀的 SQL 调优、缓存设计与分布式问题解决能力。拥有从需求拆解、技术选型到项目交付的完整经验，注重技术积累与业务结合，兼具技术落地能力与业务理解能力。近期将 AI 智能体工作流用于水资源论证报告的分章生成与审查，并在功能开发和联调中实践 VibeCoding。"
+    "content": "2.5 年+ Java 后端与 AI 应用全流程开发经验，深耕水利 AI 智能体、开放云平台及国家级智慧农业大数据领域。扎实掌握 Java 核心技术与分布式微服务架构，深入理解 MySQL、Redis 底层原理，具备优秀的 SQL 调优、缓存设计与全链路国产化适配能力。主导水资源论证报告智能编审系统、FastGPT 知识库增量同步与统一认证落地，并在日常工程中持续实践 VibeCoding。"
   },
   "skills": [
     {
@@ -80,7 +80,6 @@
         "达梦",
         "SQL Server",
         "PostgreSQL",
-        "ClickHouse",
         "TDEngine",
         "Redis",
         "Tendis",
@@ -125,9 +124,42 @@
   ],
   "experiences": [
     {
+      "company": "北京艾力泰尔科技有限公司",
+      "role": "Java 后端与 AI 应用开发工程师",
+      "period": "2026.04 - 2026.12",
+      "location": "北京",
+      "summary": "负责水利行业 AI 智能体应用与开放云平台后端研发，主导水资源论证报告智能编审系统、空间数据知识库异步同步及门户统一身份认证集成等核心模块交付。",
+      "highlights": [
+        {
+          "title": "水资源论证报告智能编审系统（主导）",
+          "desc": "基于 Java 与智能体工作流，将资料分析与正文生成解耦为两阶段流水线，落地分章初稿生成、检索依据关联、Word / PDF / 扫描件多格式附件审查、SSE 实时进度推送及 Word 审查报告导出。",
+          "tech": [
+            "Java",
+            "SpringBoot",
+            "TypeScript",
+            "智能体工作流",
+            "SSE",
+            "MinIO"
+          ]
+        },
+        {
+          "title": "空间数据知识库增量同步与开放云平台认证集成",
+          "desc": "设计并实现行政区划、流域、测站与河流等空间数据字典到 FastGPT 知识库的后台批量及异步增量同步与映射补全机制；完成开放云平台门户免登与 CAS 2.0 统一身份认证集成。",
+          "tech": [
+            "Java",
+            "FastGPT",
+            "Vue",
+            "CAS 2.0",
+            "异步任务",
+            "增量同步"
+          ]
+        }
+      ]
+    },
+    {
       "company": "北京农芯科技有限责任公司",
       "role": "Java 开发工程师",
-      "period": "2024.03 - 至今",
+      "period": "2024.03 - 2026.03",
       "location": "北京",
       "summary": "负责农业领域国家级大数据平台、智慧农业系统后端核心模块开发，参与技术选型、性能优化及全链路国产化适配改造，主导多源数据融合与业务核心功能落地。",
       "highlights": [
@@ -191,27 +223,6 @@
             "MinIO",
             "Ruoyi-Cloud-Plus",
             "Python"
-          ]
-        }
-      ]
-    },
-    {
-      "company": "大连东软集团研发部",
-      "role": "Java 开发工程师",
-      "period": "2023.09 - 2024.03",
-      "location": "大连",
-      "summary": "参与大数据智能告警系统开发，负责实时数据处理、动态阈值计算、告警判断核心模块的开发与优化，保障系统高实时性、高准确性，支撑通信行业设备智能监控。",
-      "highlights": [
-        {
-          "title": "中国移动湖北 / 广东动态阈值系统",
-          "desc": "设计并实现「Kafka 实时消费 → ClickHouse 时序存储 → XXL-Job 阈值计算 → Redis 缓存 → 实时告警」核心业务流程，基于 7 天 / 30 天历史数据完成动态阈值算法落地，支撑移动湖北、广东分公司机房设备监控与智能告警。告警响应延迟控制在秒级，提升设备监控智能化水平，减少人工巡检成本。",
-          "tech": [
-            "PostgreSQL",
-            "ClickHouse",
-            "SpringBoot",
-            "Redis",
-            "Kafka",
-            "XXL-Job"
           ]
         }
       ]
@@ -352,39 +363,41 @@
   ],
   "timeline": [
     {
+      "id": "elitel",
+      "period": "2026.04 - 2026.12",
+      "location": "北京",
+      "title": "北京艾力泰尔科技有限公司",
+      "shortTitle": "北京艾力泰尔",
+      "subtitle": "水利 AI 智能体与开放云平台研发",
+      "highlights": [
+        "主导水资源论证报告智能编审系统研发，基于 Java 与智能体工作流落地资料分析、分章生成、多格式附件审查与报告导出。",
+        "实现空间数据字典与 FastGPT 知识库异步增量同步，并完成开放云平台门户免登及 CAS 2.0 统一身份认证集成。"
+      ],
+      "camera": {
+        "position": [-0.38, 0.64, 1.34],
+        "target": [0.01, 0.635, 0.06],
+        "avatarYaw": -0.38,
+        "focusStickerId": "rag",
+        "fov": 29
+      },
+      "cardSide": "right"
+    },
+    {
       "id": "beijing",
-      "period": "2024.03 - 至今",
+      "period": "2024.03 - 2026.03",
       "location": "北京",
       "title": "北京农芯科技",
+      "shortTitle": "北京农芯科技",
       "subtitle": "国家级智慧农业大数据平台",
       "highlights": [
         "开发土壤墒情监测与农业用水决策模块，整合气象、土壤和作物数据。",
         "主导平台全链路国产化改造，解决麒麟系统兼容、跨库语法和分布式缓存一致性问题。"
       ],
       "camera": {
-        "position": [-0.38, 0.64, 1.34],
-        "target": [0.01, 0.635, 0.06],
-        "avatarYaw": -0.38,
-        "focusStickerId": "beijing",
-        "fov": 29
-      },
-      "cardSide": "right"
-    },
-    {
-      "id": "dalian",
-      "period": "2023.09 - 2024.03",
-      "location": "大连",
-      "title": "大连东软集团研发部",
-      "subtitle": "中国移动动态阈值告警系统",
-      "highlights": [
-        "用 Kafka 消费实时数据，借助 ClickHouse 存储和查询历史指标。",
-        "根据 7 天和 30 天历史数据计算动态阈值，实现设备异常秒级告警。"
-      ],
-      "camera": {
         "position": [0.34, 0.79, 1.06],
         "target": [0.01, 0.795, 0.08],
         "avatarYaw": 0.42,
-        "focusStickerId": "alert",
+        "focusStickerId": "agriculture",
         "fov": 28
       },
       "cardSide": "left"
@@ -394,6 +407,7 @@
       "period": "2016.09 - 2023.06",
       "location": "内蒙古 → 大连",
       "title": "从计算机科学到量化研究",
+      "shortTitle": "计算机硕士 · 量化研究",
       "subtitle": "内蒙古科技大学本科 · 大连交通大学硕士",
       "highlights": [
         "分析公链架构，阅读 Rust 源码并绘制核心流程。",
@@ -413,6 +427,7 @@
       "period": "Now",
       "location": "",
       "title": "AI 应用与 VibeCoding",
+      "shortTitle": "AI 与 VibeCoding",
       "subtitle": "从分布式 Java 后端到 AI 智能体",
       "highlights": [
         "将业务逻辑封装为智能体可调用的工具，编排多步工作流。",
@@ -443,7 +458,7 @@
     {
       "id": "java",
       "label": "Java",
-      "nodeId": "dalian",
+      "nodeId": "beijing",
       "region": "cheek",
       "image": "stickers/java.webp",
       "position": [-0.086, 0.742, 0.086],
@@ -454,7 +469,7 @@
     {
       "id": "beijing",
       "label": "北京 BEIJING",
-      "nodeId": "beijing",
+      "nodeId": "elitel",
       "region": "cheek",
       "image": "stickers/beijing.webp",
       "position": [0.060, 0.708, 0.114],
@@ -474,11 +489,11 @@
       "rotation": -0.10
     },
     {
-      "id": "alert",
-      "label": "实时告警",
-      "nodeId": "dalian",
+      "id": "rag",
+      "label": "知识库 / RAG",
+      "nodeId": "elitel",
       "region": "cheek",
-      "image": "stickers/alert.webp",
+      "image": "stickers/rag.webp",
       "position": [0.076, 0.740, 0.100],
       "normal": [0.58, 0.02, 0.81],
       "scale": 0.038,
@@ -553,7 +568,7 @@
     {
       "id": "docker",
       "label": "Docker",
-      "nodeId": "beijing",
+      "nodeId": "elitel",
       "region": "pocket",
       "image": "stickers/docker.webp",
       "position": [0.134, 0.278, 0.018],

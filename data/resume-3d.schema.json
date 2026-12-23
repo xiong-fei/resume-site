@@ -11,8 +11,8 @@
       "maxItems": 4,
       "items": { "$ref": "#/definitions/node" },
       "allOf": [
+        { "contains": { "properties": { "id": { "const": "elitel" } } } },
         { "contains": { "properties": { "id": { "const": "beijing" } } } },
-        { "contains": { "properties": { "id": { "const": "dalian" } } } },
         { "contains": { "properties": { "id": { "const": "education" } } } },
         { "contains": { "properties": { "id": { "const": "ai" } } } }
       ]
@@ -27,7 +27,7 @@
   },
   "definitions": {
     "text": { "type": "string", "minLength": 1 },
-    "nodeId": { "enum": ["beijing", "dalian", "education", "ai"] },
+    "nodeId": { "enum": ["elitel", "beijing", "education", "ai"] },
     "vector": {
       "type": "array", "minItems": 3, "maxItems": 3,
       "items": { "type": "number" }
@@ -40,6 +40,7 @@
         "period": { "$ref": "#/definitions/text" },
         "location": { "type": "string" },
         "title": { "$ref": "#/definitions/text" },
+        "shortTitle": { "$ref": "#/definitions/text" },
         "subtitle": { "$ref": "#/definitions/text" },
         "highlights": {
           "type": "array", "minItems": 2, "maxItems": 3,
