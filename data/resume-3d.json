@@ -1,9 +1,9 @@
 {
   "$schema": "./resume-3d.schema.json",
   "meta": {
-    "title": "熊飞 · Java 后端 · AI 应用与 VibeCoding 实践者",
-    "description": "熊飞的个人简历，从 Java 分布式后端、智慧农业大数据平台到 AI 应用与智能体开发。",
-    "keywords": "熊飞, Java, 后端开发, 微服务, 分布式, 大数据, AI 应用, VibeCoding, 智能体",
+    "title": "熊飞 · Java 后端架构 · AI Agent 与大模型应用开发",
+    "description": "熊飞的个人简历，2.5 年+ Java 分布式后端与 AI Agent 应用开发，涵盖 LangGraph、LangGraph4j、LangChain、AgentScope、Spring AI 2.0、RAG、GraphRAG、MCP、A2A、HITL 与大模型微调实践。",
+    "keywords": "熊飞, Java, 后端架构, 微服务, 分布式, 大数据, AI Agent, 大模型应用开发, LangGraph, LangGraph4j, LangChain, AgentScope, Spring AI 2.0, RAG, GraphRAG, MCP, A2A, HITL, 大模型微调, VibeCoding",
     "author": "熊飞"
   },
   "basic": {
@@ -12,7 +12,7 @@
     "alias": "xiong-fei",
     "status": "2.5 年+ Java 后端开发经验",
     "tag": "27 岁 · 硕士研究生",
-    "headline": "Java 后端 · AI 应用与 VibeCoding 实践者",
+    "headline": "Java 后端架构 · AI Agent 与大模型应用开发",
     "contacts": [
       {
         "type": "email",
@@ -20,6 +20,12 @@
         "label": "2501652708@qq.com",
         "href": "mailto:2501652708@qq.com",
         "copyable": true
+      },
+      {
+        "type": "link",
+        "icon": "ti-brand-github",
+        "label": "GitHub",
+        "href": "https://github.com/xiong-fei"
       },
       {
         "type": "link",
@@ -37,8 +43,8 @@
     },
     {
       "icon": "ti-sparkles",
-      "title": "AI 智能体与知识库工程",
-      "desc": "将行业业务与 Java 后端封装为智能体工具，落地报告分章编审、SSE 实时审查与 FastGPT 增量知识库同步，跑通 AI 应用生产级交付。"
+      "title": "AI Agent 编排与 RAG 工程",
+      "desc": "深耕 LangGraph4j 有状态图编排与 AgentScope 多 Agent 协同，落地 Hybrid GraphRAG（PGVector / Neo4j / RRF 混合检索）、MCP 协议、HITL 断点审批与 FastGPT 增量知识库生产级交付。"
     },
     {
       "icon": "ti-shield-check",
@@ -48,9 +54,33 @@
   ],
   "summary": {
     "title": "个人简介",
-    "content": "2.5 年+ Java 后端与 AI 应用全流程开发经验，深耕水利 AI 智能体、开放云平台及国家级智慧农业大数据领域。扎实掌握 Java 核心技术与分布式微服务架构，深入理解 MySQL、Redis 底层原理，具备优秀的 SQL 调优、缓存设计与全链路国产化适配能力。主导水资源论证报告智能编审系统、FastGPT 知识库增量同步与统一认证落地，并在日常工程中持续实践 VibeCoding。"
+    "content": "2.5 年+ Java 分布式后端与 AI Agent 全链路开发经验，深耕水利 AI 智能体、开放云平台及国家级智慧农业大数据领域。扎实掌握 Java 微服务架构与 MySQL / Redis 底层原理，具备优秀的 SQL 调优、缓存设计与全链路国产化改造能力；聚焦多 Agent 编排（LangGraph4j / AgentScope）、企业级 RAG / Hybrid GraphRAG、MCP 工具协议与 HITL 人机协同工程落地，并在日常研发中持续实践 VibeCoding。"
   },
   "skills": [
+    {
+      "icon": "ti-sparkles",
+      "category": "AI 智能体与大模型工程",
+      "featured": true,
+      "items": [
+        "LangGraph / LangGraph4j",
+        "AgentScope Java",
+        "LangChain / LangChain4j",
+        "Spring AI 2.0",
+        "RAG / Hybrid GraphRAG",
+        "PGVector (HNSW)",
+        "Neo4j",
+        "BM25 + RRF 混合检索",
+        "Reranker 精排",
+        "MCP 协议",
+        "A2A 协议",
+        "Agent Skills",
+        "HITL 人机协同",
+        "Checkpoint 状态机",
+        "FastGPT",
+        "大模型微调 (SFT / LoRA)"
+      ],
+      "note": "熟练掌握 LangGraph4j 图编排、AgentScope 多 Agent 协同、企业级 RAG/GraphRAG 调优与 MCP/HITL 落地；熟悉 Spring AI 2.0 与 LangChain 生态；了解 A2A 协议及大模型微调（SFT / LoRA）范式与 RAG/微调/长上下文选型边界"
+    },
     {
       "icon": "ti-code",
       "category": "核心语言与框架",
@@ -230,6 +260,57 @@
   ],
   "projects": [
     {
+      "name": "通用知识图谱自动构建与 Hybrid GraphRAG 智能体",
+      "alias": "kg-auto-builder-agent",
+      "role": "个人开源项目 · AI Agent 架构",
+      "period": "2026.12",
+      "description": "面向复杂行业文档的双断点人机协同（HITL）多 Agent 知识图谱自动构建、质量审计与「建完即问」Hybrid GraphRAG 智能体工作台。",
+      "highlights": [
+        "基于 AgentScope Java 2.0.5 构建 4 个专职子 Agent，集成 @Tool 声明、Hook 拦截与运行态模型内存热切。",
+        "设计双断点 HITL 持久化状态机与 SSE 断线回放：AntV G6 可视化 Schema 审批、6 态质量冲突审计与幂等 UNWIND MERGE 入图，配合 SHA-256 指纹快照实现 0 Token 复用。",
+        "基于 Neo4j 5（GraphStore SPI）+ PGVector 1024 维 HNSW 落地 Hybrid GraphRAG（余弦 + RRF + 1~3 跳子图推理及页/行溯源），并标准 MCP Server 暴露 5 个工具。"
+      ],
+      "tech": [
+        "Java 17",
+        "Spring Boot 3",
+        "AgentScope Java 2.0",
+        "Neo4j 5",
+        "PGVector HNSW",
+        "Hybrid GraphRAG",
+        "MCP",
+        "HITL",
+        "SSE",
+        "Vue 3",
+        "AntV G6"
+      ],
+      "link": "https://github.com/xiong-fei/kg-auto-builder-agent"
+    },
+    {
+      "name": "农情墒情与气象智能分析报表 Agent",
+      "alias": "soil-meteo-agent",
+      "role": "个人开源项目 · AI Agent 架构",
+      "period": "2026.12",
+      "description": "基于「大模型语义编排 + 确定性 Java BigDecimal 计算引擎」零幻觉混合架构的农情气象智能报表 Agent，将 30+ 碎片化硬编码脚本收敛为自然语言驱动的统一工作台。",
+      "highlights": [
+        "采用 LangGraph4j 6 节点 StateGraph + MemorySaver Checkpoint + interruptBefore 实现 HITL 断点确认续流，支持台账分析与通用问答双路由。",
+        "将 30+ 碎片化硬编码导出脚本收敛为 4 类统一报表范式，全部统计指标在确定性 Java BigDecimal 引擎中完成，彻底杜绝口径漂移与数字幻觉。",
+        "全链路输出 DataQualityReport 数据质量透明审计，集成 Alibaba EasyExcel 多 Sheet 流式导出与 SSE 流式对话工作台。"
+      ],
+      "tech": [
+        "Java 17",
+        "Spring Boot 3",
+        "LangGraph4j",
+        "HITL Checkpoint",
+        "DeepSeek",
+        "MySQL 8.0",
+        "EasyExcel",
+        "SSE",
+        "Vue 3",
+        "ECharts"
+      ],
+      "link": "https://github.com/xiong-fei/soil-meteo-agent"
+    },
+    {
       "name": "水资源论证报告编审助手",
       "alias": "将项目资料整理成分章初稿，再按大纲、内容和格式列出可逐章复核的问题。",
       "role": "Java 后端与智能体工作流开发",
@@ -271,6 +352,29 @@
       "link": ""
     },
     {
+      "name": "数字藏品交易平台",
+      "alias": "虚拟数字藏品交易 APP 后端",
+      "role": "个人开源项目",
+      "period": "2025.01 - 2025.06",
+      "description": "独立开发虚拟数字藏品交易 APP 后端，基于第三方区块链服务实现数字财产链上转移，开发藏品铸造、发售、空投、秒杀、转售等核心功能，支撑生肖、星座、新年等多系列数字藏品上线运营。",
+      "highlights": [
+        "设计高并发秒杀方案，解决藏品发售过程中的超卖、重复下单、接口限流等问题",
+        "对接联盟链（文昌链），实现藏品的铸造、上链等操作",
+        "优化订单超时关单任务，引入基于 XXL-Job + 线程池的方案，关单性能从 10 单/s 提升到 50 单/秒",
+        "引入雪花算法 + Redis 自增 ID，实现唯一订单号生成",
+        "引入 ElasticSearch 解决管理人员订单查询性能问题，并解决深分页"
+      ],
+      "tech": [
+        "SpringBoot",
+        "Redis",
+        "SpringCloud",
+        "RocketMQ",
+        "ElasticSearch",
+        "Dubbo"
+      ],
+      "link": "https://gitee.com/xiong--fei"
+    },
+    {
       "name": "Club 社区",
       "alias": "程序员专属沟通交流社区",
       "role": "个人开源项目",
@@ -297,29 +401,6 @@
         "Gateway",
         "MyBatis",
         "ElasticSearch"
-      ],
-      "link": "https://gitee.com/xiong--fei"
-    },
-    {
-      "name": "数字藏品交易平台",
-      "alias": "虚拟数字藏品交易 APP 后端",
-      "role": "个人开源项目",
-      "period": "2025.01 - 2025.06",
-      "description": "独立开发虚拟数字藏品交易 APP 后端，基于第三方区块链服务实现数字财产链上转移，开发藏品铸造、发售、空投、秒杀、转售等核心功能，支撑生肖、星座、新年等多系列数字藏品上线运营。",
-      "highlights": [
-        "设计高并发秒杀方案，解决藏品发售过程中的超卖、重复下单、接口限流等问题",
-        "对接联盟链（文昌链），实现藏品的铸造、上链等操作",
-        "优化订单超时关单任务，引入基于 XXL-Job + 线程池的方案，关单性能从 10 单/s 提升到 50 单/秒",
-        "引入雪花算法 + Redis 自增 ID，实现唯一订单号生成",
-        "引入 ElasticSearch 解决管理人员订单查询性能问题，并解决深分页"
-      ],
-      "tech": [
-        "SpringBoot",
-        "Redis",
-        "SpringCloud",
-        "RocketMQ",
-        "ElasticSearch",
-        "Dubbo"
       ],
       "link": "https://gitee.com/xiong--fei"
     },
@@ -426,12 +507,12 @@
       "id": "ai",
       "period": "Now",
       "location": "",
-      "title": "AI 应用与 VibeCoding",
-      "shortTitle": "AI 与 VibeCoding",
-      "subtitle": "从分布式 Java 后端到 AI 智能体",
+      "title": "AI Agent 工程与多智能体架构",
+      "shortTitle": "AI Agent · 多智能体",
+      "subtitle": "LangGraph4j · AgentScope · GraphRAG · MCP",
       "highlights": [
-        "将业务逻辑封装为智能体可调用的工具，编排多步工作流。",
-        "把 AI 辅助编码融入需求拆解、功能开发与结果核验。"
+        "开源双 Agent 实战：基于 LangGraph4j 状态图编排与 AgentScope 多 Agent 协同，落地 HITL 断点审批、Hybrid GraphRAG 与 MCP 协议。",
+        "熟悉 Spring AI 2.0 与 LangChain 生态，融合 VibeCoding 与 Agent Skills，打通从分布式 Java 后端到企业级 AI 应用的工程闭环。"
       ],
       "camera": {
         "position": [0.24, 0.77, 1.12],
@@ -533,11 +614,11 @@
       "rotation": -0.11
     },
     {
-      "id": "gitee",
-      "label": "Gitee",
+      "id": "github",
+      "label": "GitHub",
       "nodeId": "ai",
       "region": "chest",
-      "image": "stickers/gitee.webp",
+      "image": "stickers/github.webp",
       "position": [-0.040, 0.520, 0.074],
       "normal": [-0.14, 0.02, 0.99],
       "scale": 0.060,
@@ -555,11 +636,11 @@
       "rotation": 0.08
     },
     {
-      "id": "python",
-      "label": "Python",
+      "id": "langgraph",
+      "label": "LangGraph",
       "nodeId": "ai",
       "region": "chest",
-      "image": "stickers/python.webp",
+      "image": "stickers/langgraph.webp",
       "position": [0.038, 0.518, 0.082],
       "normal": [0.24, 0.08, 0.97],
       "scale": 0.062,
