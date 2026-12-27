@@ -158,30 +158,56 @@
       "role": "Java 后端与 AI 应用开发工程师",
       "period": "2026.04 - 2026.12",
       "location": "北京",
-      "summary": "负责水利行业 AI 应用与开放云平台后端研发，基于轻量化 Spring Boot 单体服务、FastGPT 二次开发及 AI 辅助开发（VibeCoding），主导水资源论证报告智能编审系统、空间数据知识库异步增量同步及门户 CAS 2.0 统一认证集成交付。",
+      "summary": "负责水利行业 AI 应用、知识图谱自动构建与开放云平台全栈研发，主导核心业务 Java 架构重构、RAG 知识库增量同步、无事务图库入图及开放 API 网关落地。",
       "highlights": [
         {
-          "title": "水资源论证报告智能编审系统（主导）",
-          "desc": "基于轻量化 Spring Boot 单体服务与智能体工作流，结合 AI 辅助开发（VibeCoding）落地水利报告编审：将资料分析与正文生成解耦为两阶段流水线，实现分章初稿生成、检索依据关联、Word / PDF / 扫描件多格式附件审查、SSE 实时进度推送及 Word 审查报告导出。",
+          "title": "水资源论证报告智能编审系统（主导 · 后端 Java 重构）",
+          "desc": "主导业务后端由 Python 向 Spring Boot 3 迁移及审查插件化改造，解决沙箱进程池死锁；将资料分析与正文生成解耦为两阶段流水线，落地多格式/扫描件解析、大纲/样式/内容三路智能审查、SSE 实时进度编排及标准化 Word 自动成稿。",
           "tech": [
-            "Java",
-            "Spring Boot",
-            "TypeScript",
+            "Java 17",
+            "Spring Boot 3",
+            "插件化审查",
             "智能体工作流",
             "SSE",
-            "MinIO"
+            "Word 自动成稿"
           ]
         },
         {
-          "title": "空间数据知识库异步增量同步与门户 CAS 2.0 统一认证",
-          "desc": "基于 FastGPT 二次开发，设计并实现行政区划、流域、测站与河流等空间数据字典的后台批量及异步增量同步与映射定时补全机制；完成开放云平台门户免登与 CAS 2.0 统一身份认证集成。",
+          "title": "RAG 知识库增量同步与最终一致性补偿架构",
+          "desc": "针对 FastGPT 异步入队无法即时回查 dataId 且缺乏主键更新的痛点，设计水利空间主数据增/全量同步管道；构建业务主键映射表、待索引空串占位及 CAS 防重入定时回填补偿与失效自愈机制，保障检索实时准确。",
           "tech": [
             "Java",
             "Spring Boot",
             "FastGPT 二次开发",
+            "RAG 增量同步",
+            "CAS 防重入",
+            "最终一致性补偿"
+          ]
+        },
+        {
+          "title": "水利知识图谱自动建模与构建平台（端到端主导）",
+          "desc": "研发领域规则编译器融合业务约束与图库 Schema，以 Spring Boot 租约调度联动 BullMQ 并发抽取；攻克无事务图库（TuGraph）入图一致性难题，实现全量前置预检、质量核对、幂等写入及发布对账补偿，并二开跨框架无状态证据审阅画布。",
+          "tech": [
+            "Spring Boot",
+            "BullMQ",
+            "TuGraph",
+            "规则编译器",
+            "幂等入图",
+            "证据审阅画布"
+          ]
+        },
+        {
+          "title": "开放云平台全栈 0→1 主导研发与开放 API 网关",
+          "desc": "主导开放云平台后端（Java 17 / PostgreSQL / Redis）及 B/C 端双前端（Vue / Nuxt 3）落地；设计 CAS 2.0、Sa-Token 及 HMAC-SHA256 短时票据 SSO（Redis 防重放 + 周期复查单点登出）三套隔离鉴权体系，研发五层限流、并发保护、AES-GCM/SHA-256 加密令牌与文档路由自动同步的开放网关，打通双主体实名认证与 MinIO 公私桶隔离。",
+          "tech": [
+            "Java 17",
+            "PostgreSQL",
+            "Redis",
             "Vue",
-            "CAS 2.0",
-            "异步增量同步"
+            "Nuxt 3",
+            "CAS 2.0 / Sa-Token / SSO",
+            "开放 API 网关",
+            "MinIO"
           ]
         }
       ]
@@ -313,25 +339,27 @@
       "link": "https://github.com/xiong-fei/soil-meteo-agent"
     },
     {
-      "name": "水利 AI 智能编审与空间知识库平台",
-      "alias": "水利行业 AI 应用与空间知识库同步交付",
-      "role": "企业核心交付 · 水利 AI 后端",
+      "name": "水利 AI 编审、知识图谱与开放云平台",
+      "alias": "水利行业 AI 编审、图谱构建与开放云平台全栈交付",
+      "role": "企业核心交付 · 水利 AI & 开放云全栈",
       "period": "2026.04 - 2026.12",
-      "description": "基于轻量化 Spring Boot 与 FastGPT 二次开发，结合 AI 辅助开发（VibeCoding），落地水资源论证报告智能编审系统、空间数据知识库异步增量同步及门户统一身份认证。",
+      "description": "主导水利行业 AI 报告编审架构重构、RAG 空间知识库一致性同步、无事务图库自动建模构建及开放云平台全栈 0→1 落地，打通智能体应用与开放 API 网关闭环。",
       "highlights": [
-        "水资源论证报告两阶段分章编审：解耦资料分析与正文生成流水线，支持 Word / PDF / 扫描件多格式附件审查、检索依据关联、SSE 实时进度推送与 Word 审查报告导出。",
-        "FastGPT 二次开发知识库同步：实现行政区划、流域、测站与河流等空间数据字典的后台批量与异步增量同步，并定时补全映射关系保障检索持续一致。",
-        "完成开放云平台门户免登与 CAS 2.0 统一认证集成，打通水利业务系统到 AI 应用的无缝接入闭环。"
+        "报告编审 Java 重构 & RAG 补偿同步：主导后端由 Python 向 Spring Boot 3 迁移与三路插件化审查，两阶段解耦自动成稿 Word；以主键映射、空串占位及 CAS 防重入定时回填攻克 FastGPT 异步入队一致性痛点。",
+        "水利知识图谱自动建模与构建：自研领域规则编译器，以 Spring Boot 租约调度联动 BullMQ 并发抽取；攻克 TuGraph 无事务图库入图一致性（前置预检 / 幂等写入 / 对账补偿），并二开跨框架无状态证据审阅画布。",
+        "开放云平台全栈 0→1 与开放 API 网关：主导 Java 17 / PostgreSQL / Redis 后端与 Vue / Nuxt 3 双前端；构建 CAS 2.0、Sa-Token 与 HMAC-SHA256 短时票据 SSO 三套隔离鉴权，落地五层限流加密开放网关与 MinIO 公私桶隔离。"
       ],
       "tech": [
-        "Java",
-        "Spring Boot",
-        "FastGPT 二次开发",
-        "智能体工作流",
-        "SSE",
-        "MinIO",
-        "CAS 2.0",
-        "Vue"
+        "Java 17",
+        "Spring Boot 3",
+        "FastGPT",
+        "TuGraph",
+        "BullMQ",
+        "PostgreSQL",
+        "Redis",
+        "Vue / Nuxt 3",
+        "开放 API 网关",
+        "MinIO"
       ],
       "link": ""
     },
@@ -367,7 +395,9 @@
       "major": "计算机技术",
       "degree": "硕士研究生 · 工学硕士",
       "period": "2020.09 - 2023.06",
-      "highlights": []
+      "highlights": [
+        "毕业论文：基于深度学习的时间序列趋势预测研究"
+      ]
     },
     {
       "school": "内蒙古科技大学",
@@ -384,10 +414,10 @@
       "location": "北京",
       "title": "北京艾力泰尔科技有限公司",
       "shortTitle": "北京艾力泰尔",
-      "subtitle": "轻量化 Spring Boot + FastGPT 二次开发 · 水利 AI",
+      "subtitle": "水利 AI 编审 · 知识图谱构建 · 开放云平台全栈",
       "highlights": [
-        "基于轻量化 Spring Boot 单体服务与 AI 辅助开发（VibeCoding），主导水资源论证报告智能编审系统，落地两阶段分章生成、多格式附件审查、SSE 进度推送与 Word 导出。",
-        "基于 FastGPT 二次开发实现空间数据字典异步增量同步与映射补全，并完成开放云平台门户免登及 CAS 2.0 统一身份认证集成。"
+        "主导水资源论证报告后端 Spring Boot 3 重构与三路插件化编审、FastGPT 空间主数据 CAS 防重入补偿同步，并端到端交付 BullMQ 并发抽取与 TuGraph 无事务图库幂等入图平台。",
+        "0→1 主导开放云平台全栈研发（Java 17 / PostgreSQL / Vue / Nuxt 3），落地 CAS 2.0 / Sa-Token / HMAC-SHA256 短时票据 SSO 三套隔离鉴权、五层限流加密开放网关与 MinIO 公私桶隔离。"
       ],
       "camera": {
         "position": [-0.38, 0.64, 1.34],
