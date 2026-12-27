@@ -26,12 +26,6 @@
         "icon": "ti-brand-github",
         "label": "GitHub",
         "href": "https://github.com/xiong-fei"
-      },
-      {
-        "type": "link",
-        "icon": "ti-brand-gitee",
-        "label": "Gitee",
-        "href": "https://gitee.com/xiong--fei"
       }
     ]
   },
@@ -39,22 +33,22 @@
     {
       "icon": "ti-topology-star-3",
       "title": "微服务与分布式架构",
-      "desc": "精通 SpringCloud / Dubbo / Nacos / Seata 等主流组件，具备从技术选型、架构设计到核心模块落地的完整实战经验，支撑多系统高可用、高扩展。"
+      "desc": "精通 Ruoyi-Cloud-Plus、SpringCloud、Dubbo、Nacos、Feign 等主流微服务体系，具备从技术选型、架构设计到国家级农业大数据平台完整落地的实战经验。"
     },
     {
       "icon": "ti-sparkles",
       "title": "AI Agent 编排与 RAG 工程",
-      "desc": "深耕 LangGraph4j 有状态图编排与 AgentScope 多 Agent 协同，落地 Hybrid GraphRAG（PGVector / Neo4j / RRF 混合检索）、MCP 协议、HITL 断点审批与 FastGPT 增量知识库生产级交付。"
+      "desc": "深耕 LangGraph4j 有状态图编排与 AgentScope 多 Agent 协同，落地 Hybrid GraphRAG（PGVector / Neo4j / RRF 混合检索）、MCP 协议、HITL 断点审批与 FastGPT 二次开发生产级交付。"
     },
     {
       "icon": "ti-shield-check",
       "title": "国产化全链路适配",
-      "desc": "主导国家级农业平台国产化改造，完成操作系统、中间件到数据库的全链路替代，解决麒麟系统兼容、跨库语法适配与分布式缓存一致性问题。"
+      "desc": "主导国家级农业平台国产化改造，完成操作系统、中间件到数据库的全链路替代，解决麒麟系统兼容、达梦跨库语法适配与 Tendis 分布式缓存一致性问题。"
     }
   ],
   "summary": {
     "title": "个人简介",
-    "content": "2.5 年+ Java 分布式后端与 AI Agent 全链路开发经验，深耕水利 AI 智能体、开放云平台及国家级智慧农业大数据领域。扎实掌握 Java 微服务架构与 MySQL / Redis 底层原理，具备优秀的 SQL 调优、缓存设计与全链路国产化改造能力；聚焦多 Agent 编排（LangGraph4j / AgentScope）、企业级 RAG / Hybrid GraphRAG、MCP 工具协议与 HITL 人机协同工程落地，并在日常研发中持续实践 VibeCoding。"
+    "content": "2.5 年+ Java 后端与 AI Agent 全链路开发经验，深耕水利 AI 应用落地、开放云平台及国家级农业气象大数据领域。扎实掌握 Ruoyi-Cloud-Plus 微服务架构与 MySQL / Redis 底层原理，具备优秀的 SQL 调优、缓存设计与全链路国产化改造能力；聚焦多 Agent 编排（LangGraph4j / AgentScope）、企业级 RAG / Hybrid GraphRAG、FastGPT 二次开发、MCP 工具协议与 HITL 人机协同工程落地，并在日常研发中持续实践 VibeCoding。"
   },
   "skills": [
     {
@@ -146,10 +140,9 @@
         "Git",
         "Maven",
         "DDD 方法论",
-        "区块链 (Rust/Solidity)",
         "AI 辅助编码 VibeCoding"
       ],
-      "note": "国产化环境部署与全链路适配，了解 AI 辅助编码工具链"
+      "note": "国产化环境部署与全链路适配，日常实践 AI 辅助编码（VibeCoding）工具链"
     }
   ],
   "experiences": [
@@ -158,14 +151,14 @@
       "role": "Java 后端与 AI 应用开发工程师",
       "period": "2026.04 - 2026.12",
       "location": "北京",
-      "summary": "负责水利行业 AI 智能体应用与开放云平台后端研发，主导水资源论证报告智能编审系统、空间数据知识库异步同步及门户统一身份认证集成等核心模块交付。",
+      "summary": "负责水利行业 AI 应用与开放云平台后端研发，基于轻量化 Spring Boot 单体服务、FastGPT 二次开发及 AI 辅助开发（VibeCoding），主导水资源论证报告智能编审系统、空间数据知识库异步增量同步及门户 CAS 2.0 统一认证集成交付。",
       "highlights": [
         {
           "title": "水资源论证报告智能编审系统（主导）",
-          "desc": "基于 Java 与智能体工作流，将资料分析与正文生成解耦为两阶段流水线，落地分章初稿生成、检索依据关联、Word / PDF / 扫描件多格式附件审查、SSE 实时进度推送及 Word 审查报告导出。",
+          "desc": "基于轻量化 Spring Boot 单体服务与智能体工作流，结合 AI 辅助开发（VibeCoding）落地水利报告编审：将资料分析与正文生成解耦为两阶段流水线，实现分章初稿生成、检索依据关联、Word / PDF / 扫描件多格式附件审查、SSE 实时进度推送及 Word 审查报告导出。",
           "tech": [
             "Java",
-            "SpringBoot",
+            "Spring Boot",
             "TypeScript",
             "智能体工作流",
             "SSE",
@@ -173,15 +166,15 @@
           ]
         },
         {
-          "title": "空间数据知识库增量同步与开放云平台认证集成",
-          "desc": "设计并实现行政区划、流域、测站与河流等空间数据字典到 FastGPT 知识库的后台批量及异步增量同步与映射补全机制；完成开放云平台门户免登与 CAS 2.0 统一身份认证集成。",
+          "title": "空间数据知识库异步增量同步与门户 CAS 2.0 统一认证",
+          "desc": "基于 FastGPT 二次开发，设计并实现行政区划、流域、测站与河流等空间数据字典的后台批量及异步增量同步与映射定时补全机制；完成开放云平台门户免登与 CAS 2.0 统一身份认证集成。",
           "tech": [
             "Java",
-            "FastGPT",
+            "Spring Boot",
+            "FastGPT 二次开发",
             "Vue",
             "CAS 2.0",
-            "异步任务",
-            "增量同步"
+            "异步增量同步"
           ]
         }
       ]
@@ -191,68 +184,70 @@
       "role": "Java 开发工程师",
       "period": "2024.03 - 2026.03",
       "location": "北京",
-      "summary": "负责农业领域国家级大数据平台、智慧农业系统后端核心模块开发，参与技术选型、性能优化及全链路国产化适配改造，主导多源数据融合与业务核心功能落地。",
+      "summary": "基于 Ruoyi-Cloud-Plus 微服务框架负责农业与气象大数据核心后端研发，完整交付全国土壤墒情监测平台与肥料全产业链大数据平台，并主导从操作系统、中间件到数据库的全链路国产化改造。",
       "highlights": [
         {
-          "title": "全国土壤墒情监测平台",
-          "desc": "围绕土壤水分、气象、作物生长多维度数据，开发数据填报、站点管理、数据查看、数据服务等核心模块，支撑农业生产指导、旱涝灾害预警与科学水资源管理，适配全国多地区农业监测场景。",
+          "title": "全国土壤墒情监测平台（核心交付）",
+          "desc": "基于 Ruoyi-Cloud-Plus 分布式微服务框架，围绕土壤水分、气象与作物生长多维度数据，完整交付数据填报、站点管理、监测分析与数据服务等核心模块，支撑全国多地区旱涝灾害预警与科学农业生产指导。",
           "tech": [
-            "SnailJob",
+            "Ruoyi-Cloud-Plus",
             "SpringCloud",
             "Dubbo",
+            "Nacos",
             "Feign",
-            "SQL Server",
-            "MySQL",
+            "SnailJob",
             "MyBatis-Plus",
-            "TDEngine",
-            "Ruoyi-Cloud-Plus"
+            "MySQL",
+            "SQL Server",
+            "TDEngine"
           ]
         },
         {
-          "title": "全国土壤墒情监测项目 · 国产化改造（主导）",
-          "desc": "完成从操作系统、中间件到数据库的全链路国产化替代部署，解决麒麟系统下组件兼容、跨数据库语法适配、分布式缓存一致性等问题，实现平台在国产化环境下稳定运行，支撑全国农业监测站点数据正常采集与分析。",
+          "title": "全国土壤墒情监测平台 · 全链路国产化改造（主导）",
+          "desc": "主导完成从麒麟操作系统、RocketMQ / Kafka 中间件到达梦数据库与 Tendis 缓存的全链路国产化替代部署，攻克麒麟系统组件兼容、达梦跨库语法适配与分布式缓存一致性难题，保障全国农业监测站点稳定运行。",
           "tech": [
             "麒麟系统",
+            "达梦数据库",
+            "Tendis",
             "Docker",
             "Kafka",
             "RocketMQ",
-            "达梦数据库",
-            "MySQL",
             "Nacos",
             "Redis",
-            "Tendis",
-            "Nginx",
             "Tengine",
             "MinIO"
           ]
         },
         {
-          "title": "粮棉作物高水效农业智慧决策平台",
-          "desc": "基于 SpringCloud 微服务架构搭建全国棉粮灌区智慧农业平台，完成实时数据采集、农水信息监测、灌区需水预报、农业用水效率评价等核心功能，为农业生产智能决策提供数据支撑。",
+          "title": "肥料全产业链大数据平台（核心交付）",
+          "desc": "基于 Ruoyi-Cloud-Plus 微服务架构完整交付肥料生产、登记备案、流通、施用与质量监督全环节数据采集、清洗、存储与整合模块，构建肥料全产业链专题数据库，支撑行业监管与数字化转型。",
           "tech": [
+            "Ruoyi-Cloud-Plus",
             "SpringCloud",
-            "MySQL",
+            "Dubbo",
             "Nacos",
             "Feign",
-            "Dubbo",
-            "MinIO",
-            "SnailJob",
             "MyBatis-Plus",
-            "SuperMap",
-            "Ruoyi-Cloud-Plus"
+            "达梦",
+            "MySQL",
+            "Redis",
+            "MinIO"
           ]
         },
         {
-          "title": "肥料全产业链大数据平台",
-          "desc": "实现肥料生产、登记备案、流通、施用、质量监督等全环节数据的采集、清洗、存储与整合，构建肥料全产业链专题数据库，支撑肥料产业数字化转型与行业监管。",
+          "title": "粮棉作物高水效农业智慧决策平台",
+          "desc": "基于 Ruoyi-Cloud-Plus 与 SpringCloud 微服务架构参与搭建全国棉粮灌区智慧农业平台，完成实时数据采集、农水信息监测、灌区需水预报与农业用水效率评价等核心功能。",
           "tech": [
-            "达梦",
-            "MySQL",
-            "Nacos",
-            "Redis",
-            "MinIO",
             "Ruoyi-Cloud-Plus",
-            "Python"
+            "SpringCloud",
+            "Dubbo",
+            "Nacos",
+            "Feign",
+            "SnailJob",
+            "MyBatis-Plus",
+            "MySQL",
+            "MinIO",
+            "SuperMap"
           ]
         }
       ]
@@ -311,117 +306,50 @@
       "link": "https://github.com/xiong-fei/soil-meteo-agent"
     },
     {
-      "name": "水资源论证报告编审助手",
-      "alias": "将项目资料整理成分章初稿，再按大纲、内容和格式列出可逐章复核的问题。",
-      "role": "Java 后端与智能体工作流开发",
-      "period": "2026.08 - 2026.12",
-      "description": "将项目资料整理成分章初稿，再按大纲、内容和格式列出可逐章复核的问题。",
+      "name": "水利 AI 智能编审与空间知识库平台",
+      "alias": "水利行业 AI 应用与空间知识库同步交付",
+      "role": "企业核心交付 · 水利 AI 后端",
+      "period": "2026.04 - 2026.12",
+      "description": "基于轻量化 Spring Boot 与 FastGPT 二次开发，结合 AI 辅助开发（VibeCoding），落地水资源论证报告智能编审系统、空间数据知识库异步增量同步及门户统一身份认证。",
       "highlights": [
-        "将资料分析和正文生成拆成两步，为章节正文关联检索依据。",
-        "支持 Word、PDF 和扫描件，结合附件检查章节完整性、内容与排版。",
-        "实时展示审查进度，支持按章节筛选问题，导出 Word 审查报告。"
+        "水资源论证报告两阶段分章编审：解耦资料分析与正文生成流水线，支持 Word / PDF / 扫描件多格式附件审查、检索依据关联、SSE 实时进度推送与 Word 审查报告导出。",
+        "FastGPT 二次开发知识库同步：实现行政区划、流域、测站与河流等空间数据字典的后台批量与异步增量同步，并定时补全映射关系保障检索持续一致。",
+        "完成开放云平台门户免登与 CAS 2.0 统一认证集成，打通水利业务系统到 AI 应用的无缝接入闭环。"
       ],
       "tech": [
         "Java",
         "Spring Boot",
-        "TypeScript",
+        "FastGPT 二次开发",
         "智能体工作流",
         "SSE",
-        "MinIO"
+        "MinIO",
+        "CAS 2.0",
+        "Vue"
       ],
       "link": ""
     },
     {
-      "name": "空间数据知识库同步工具",
-      "alias": "把行政区划、流域、测站和河流等业务字典同步到 AI 知识库，让检索内容跟上数据变化。",
-      "role": "Java 后端与前端联调",
-      "period": "2026.05 - 2026.06",
-      "description": "把行政区划、流域、测站和河流等业务字典同步到 AI 知识库，让检索内容跟上数据变化。",
+      "name": "国家级农业土壤墒情与肥料大数据平台",
+      "alias": "国家级农业气象与肥料全产业链微服务平台",
+      "role": "企业核心交付 · 农业微服务后端",
+      "period": "2024.03 - 2026.03",
+      "description": "基于 Ruoyi-Cloud-Plus 分布式微服务架构，完整交付「全国土壤墒情监测平台」与「肥料全产业链大数据平台」两大核心农业气象大数据系统，并主导全链路国产化替代部署。",
       "highlights": [
-        "支持后台批量同步，在管理页查看处理进度。",
-        "按业务记录维护知识条目映射，增删改和状态变更按条同步。",
-        "对暂未返回标识的条目定时补全映射，避免后续更新失去关联。"
+        "基于 Ruoyi-Cloud-Plus / SpringCloud / Dubbo / Nacos / MyBatis-Plus 构建高可用微服务体系，覆盖多源土壤墒情、气象与作物数据采集清洗及全产业链专题库建设。",
+        "主导从麒麟操作系统、RocketMQ / Kafka 中间件到达梦数据库与 Tendis 缓存的全链路国产化替代部署，攻克跨库语法兼容与分布式缓存一致性难题。",
+        "支撑全国多省市农业监测站点稳定运行、旱涝预警分析与肥料产业数字化监管，兼具高并发数据处理与国产化交付经验。"
       ],
       "tech": [
         "Java",
-        "FastGPT",
-        "Vue",
-        "异步任务",
-        "增量同步"
-      ],
-      "link": ""
-    },
-    {
-      "name": "数字藏品交易平台",
-      "alias": "虚拟数字藏品交易 APP 后端",
-      "role": "个人开源项目",
-      "period": "2025.01 - 2025.06",
-      "description": "独立开发虚拟数字藏品交易 APP 后端，基于第三方区块链服务实现数字财产链上转移，开发藏品铸造、发售、空投、秒杀、转售等核心功能，支撑生肖、星座、新年等多系列数字藏品上线运营。",
-      "highlights": [
-        "设计高并发秒杀方案，解决藏品发售过程中的超卖、重复下单、接口限流等问题",
-        "对接联盟链（文昌链），实现藏品的铸造、上链等操作",
-        "优化订单超时关单任务，引入基于 XXL-Job + 线程池的方案，关单性能从 10 单/s 提升到 50 单/秒",
-        "引入雪花算法 + Redis 自增 ID，实现唯一订单号生成",
-        "引入 ElasticSearch 解决管理人员订单查询性能问题，并解决深分页"
-      ],
-      "tech": [
-        "SpringBoot",
-        "Redis",
+        "Ruoyi-Cloud-Plus",
         "SpringCloud",
-        "RocketMQ",
-        "ElasticSearch",
-        "Dubbo"
-      ],
-      "link": "https://gitee.com/xiong--fei"
-    },
-    {
-      "name": "Club 社区",
-      "alias": "程序员专属沟通交流社区",
-      "role": "个人开源项目",
-      "period": "2024.06 - 2024.12",
-      "description": "独立开发面向程序员的专属沟通交流社区，采用微服务架构设计，针对程序员行业信息差问题，打造「知识积累 - 面试刷题 - 模拟面试 - 简历分析」一站式能力提升平台。",
-      "highlights": [
-        "基于 FutureTask 与 CompletableFuture 实现分类标签的并发查询，性能提升 80%",
-        "使用 ThreadLocal 配合网关拦截器、Feign 拦截器封装用户上下文全局工具",
-        "针对高并发接口，采用 Guava 本地缓存配合函数式编程、泛型封装本地缓存工具，兼顾性能与通用性",
-        "基于 Redis ZSet 实现实时排行榜，解决传统数据库大量交互的瓶颈",
-        "选取 XXL-Job 配合 Redis Hash 实现点赞收藏的开发及数据持久化，减轻数据库交互压力",
-        "使用 WebSocket 实现前后端实时信息推送，扩展心跳机制与连接鉴权",
-        "采用 DFA 算法封装敏感词工具，实现发布内容毫秒级检测，支持大量内容",
-        "对接阿里百炼大模型，实现 AI 出题、AI 评分，优化 HTTP 工具性能"
-      ],
-      "tech": [
-        "MySQL",
-        "Redis",
-        "Jenkins",
-        "XXL-Job",
+        "Dubbo",
         "Nacos",
-        "Satoken",
-        "Feign",
-        "Gateway",
-        "MyBatis",
-        "ElasticSearch"
-      ],
-      "link": "https://gitee.com/xiong--fei"
-    },
-    {
-      "name": "Velax 区块链",
-      "alias": "校内科研项目 · 公链架构分析",
-      "role": "科研项目",
-      "period": "2022.09 - 2023.03",
-      "description": "基于以太坊 2.0 对 Solana 链上 Velas-chain 公链进行全架构分析，完成 Rust 文件解析、注释及核心流程绘制，梳理公链底层运行逻辑与架构设计。",
-      "highlights": [
-        "完成 Velas-chain 公链全部 Rust 文件解析与核心流程绘制，梳理底层运行逻辑与架构",
-        "以虚拟货币交易为研究基础，基于 Python 开发金融股票量化模型，融合 CNN-LSTM 神经网络与 Informer 注意力机制实现交易趋势预测，完成毕业课题研究"
-      ],
-      "tech": [
-        "Rust",
-        "Solidity",
-        "以太坊",
-        "比特币",
-        "Python",
-        "TensorFlow",
-        "CNN-LSTM"
+        "MyBatis-Plus",
+        "MySQL",
+        "达梦",
+        "Redis",
+        "麒麟系统"
       ],
       "link": ""
     }
@@ -449,10 +377,10 @@
       "location": "北京",
       "title": "北京艾力泰尔科技有限公司",
       "shortTitle": "北京艾力泰尔",
-      "subtitle": "水利 AI 智能体与开放云平台研发",
+      "subtitle": "轻量化 Spring Boot + FastGPT 二次开发 · 水利 AI",
       "highlights": [
-        "主导水资源论证报告智能编审系统研发，基于 Java 与智能体工作流落地资料分析、分章生成、多格式附件审查与报告导出。",
-        "实现空间数据字典与 FastGPT 知识库异步增量同步，并完成开放云平台门户免登及 CAS 2.0 统一身份认证集成。"
+        "基于轻量化 Spring Boot 单体服务与 AI 辅助开发（VibeCoding），主导水资源论证报告智能编审系统，落地两阶段分章生成、多格式附件审查、SSE 进度推送与 Word 导出。",
+        "基于 FastGPT 二次开发实现空间数据字典异步增量同步与映射补全，并完成开放云平台门户免登及 CAS 2.0 统一身份认证集成。"
       ],
       "camera": {
         "position": [-0.38, 0.64, 1.34],
@@ -469,10 +397,10 @@
       "location": "北京",
       "title": "北京农芯科技",
       "shortTitle": "北京农芯科技",
-      "subtitle": "国家级智慧农业大数据平台",
+      "subtitle": "Ruoyi-Cloud-Plus 微服务 · 农业气象大数据",
       "highlights": [
-        "开发土壤墒情监测与农业用水决策模块，整合气象、土壤和作物数据。",
-        "主导平台全链路国产化改造，解决麒麟系统兼容、跨库语法和分布式缓存一致性问题。"
+        "基于 Ruoyi-Cloud-Plus 微服务框架完整交付全国土壤墒情监测平台与肥料全产业链大数据平台，整合气象、土壤与作物多源数据。",
+        "主导平台全链路国产化改造，攻克麒麟系统兼容、达梦跨库语法适配与 Tendis 分布式缓存一致性难题。"
       ],
       "camera": {
         "position": [0.34, 0.79, 1.06],
@@ -487,12 +415,12 @@
       "id": "education",
       "period": "2016.09 - 2023.06",
       "location": "内蒙古 → 大连",
-      "title": "从计算机科学到量化研究",
-      "shortTitle": "计算机硕士 · 量化研究",
-      "subtitle": "内蒙古科技大学本科 · 大连交通大学硕士",
+      "title": "计算机科班本硕培养",
+      "shortTitle": "计算机硕士 · 科班底座",
+      "subtitle": "内蒙古科技大学本科 · 大连交通大学工学硕士",
       "highlights": [
-        "分析公链架构，阅读 Rust 源码并绘制核心流程。",
-        "用 Python 构建量化模型，结合 CNN-LSTM 与 Informer 预测交易趋势。"
+        "计算机科学与技术本硕科班培养，具备扎实的数据结构、算法与分布式系统工程基础。",
+        "硕士阶段完成基于深度学习的时间序列趋势预测研究（毕业论文），为转向 AI 大模型与智能体工程打下理论底座。"
       ],
       "camera": {
         "position": [-0.48, 0.46, 1.88],
