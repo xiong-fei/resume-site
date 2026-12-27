@@ -5,6 +5,17 @@
   "type": "object",
   "required": ["basic", "experiences", "education", "projects", "timeline", "stickers"],
   "properties": {
+    "basic": {
+      "type": "object",
+      "required": ["name", "contacts"],
+      "properties": {
+        "contacts": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/definitions/contact" }
+        }
+      }
+    },
     "timeline": {
       "type": "array",
       "minItems": 4,
@@ -27,6 +38,17 @@
   },
   "definitions": {
     "text": { "type": "string", "minLength": 1 },
+    "contact": {
+      "type": "object",
+      "required": ["type", "label", "href"],
+      "properties": {
+        "type": { "enum": ["phone", "email", "link"] },
+        "icon": { "$ref": "#/definitions/text" },
+        "label": { "$ref": "#/definitions/text" },
+        "href": { "$ref": "#/definitions/text" },
+        "copyable": { "type": "boolean" }
+      }
+    },
     "nodeId": { "enum": ["elitel", "beijing", "education", "ai"] },
     "vector": {
       "type": "array", "minItems": 3, "maxItems": 3,

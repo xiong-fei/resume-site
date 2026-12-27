@@ -15,6 +15,13 @@
     "headline": "Java 后端架构 · AI Agent 与大模型应用开发",
     "contacts": [
       {
+        "type": "phone",
+        "icon": "ti-phone",
+        "label": "158-4727-2892",
+        "href": "tel:15847272892",
+        "copyable": true
+      },
+      {
         "type": "email",
         "icon": "ti-mail",
         "label": "2501652708@qq.com",
