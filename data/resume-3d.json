@@ -2,8 +2,8 @@
   "$schema": "./resume-3d.schema.json",
   "meta": {
     "title": "熊飞 · Java 后端架构 · AI Agent 与大模型应用开发",
-    "description": "熊飞的个人简历，2.5 年+ Java 分布式后端与 AI Agent 应用开发，涵盖 LangGraph、LangGraph4j、LangChain、AgentScope、Spring AI 2.0、RAG、GraphRAG、MCP、A2A、HITL 与大模型微调实践。",
-    "keywords": "熊飞, Java, 后端架构, 微服务, 分布式, 大数据, AI Agent, 大模型应用开发, LangGraph, LangGraph4j, LangChain, AgentScope, Spring AI 2.0, RAG, GraphRAG, MCP, A2A, HITL, 大模型微调, VibeCoding",
+    "description": "熊飞的个人简历，2.5 年+ Java 分布式后端与 AI Agent 应用开发，涵盖 LangGraph、LangGraph4j、LangChain / LangChain4j、AgentScope Java、RAG、GraphRAG、MCP、A2A、HITL 与大模型微调实践。",
+    "keywords": "熊飞, Java, 后端架构, 微服务, 分布式, 大数据, AI Agent, 大模型应用开发, LangGraph, LangGraph4j, LangChain, LangChain4j, AgentScope Java, RAG, GraphRAG, MCP, A2A, HITL, 大模型微调, VibeCoding",
     "author": "熊飞"
   },
   "basic": {
@@ -66,7 +66,6 @@
         "LangGraph / LangGraph4j",
         "AgentScope Java",
         "LangChain / LangChain4j",
-        "Spring AI 2.0",
         "RAG / Hybrid GraphRAG",
         "PGVector (HNSW)",
         "Neo4j",
@@ -80,7 +79,7 @@
         "FastGPT",
         "大模型微调 (SFT / LoRA)"
       ],
-      "note": "熟练掌握 LangGraph4j 图编排、AgentScope 多 Agent 协同、企业级 RAG/GraphRAG 调优与 MCP/HITL 落地；熟悉 Spring AI 2.0 与 LangChain 生态；了解 A2A 协议及大模型微调（SFT / LoRA）范式与 RAG/微调/长上下文选型边界"
+      "note": "熟练掌握 LangGraph4j 图编排、AgentScope Java 多 Agent 协同、企业级 RAG/GraphRAG 调优与 MCP/HITL 落地；熟悉 LangChain / LangChain4j 生态与 SSE 双层流式通信；了解 A2A 协议及大模型微调（SFT / LoRA）范式与 RAG/微调/长上下文选型边界"
     },
     {
       "icon": "ti-code",
@@ -477,7 +476,7 @@
       "subtitle": "LangGraph4j · AgentScope · GraphRAG · MCP",
       "highlights": [
         "开源双 Agent 实战：基于 LangGraph4j 状态图编排与 AgentScope 多 Agent 协同，落地 HITL 断点审批、Hybrid GraphRAG 与 MCP 协议。",
-        "熟悉 Spring AI 2.0 与 LangChain 生态，融合 VibeCoding 与 Agent Skills，打通从分布式 Java 后端到企业级 AI 应用的工程闭环。"
+        "熟悉 LangChain / LangChain4j 生态与 SSE 流式通信，融合 VibeCoding 与 Agent Skills，打通从分布式 Java 后端到企业级 AI 应用的工程闭环。"
       ],
       "camera": {
         "position": [0.24, 0.77, 1.12],
